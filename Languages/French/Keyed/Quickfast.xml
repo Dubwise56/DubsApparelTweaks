@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VisibilityTogglesDesc>Couches à masquer</VisibilityTogglesDesc>
+  <HatFiltersTip>Ctrl+J sur un personnage sélectionné affiche ou masque ce type de chapeau</HatFiltersTip>
+  <HairFiltersTip>Ctrl+H sur un personnage sélectionné affiche ou masque cette coiffure sous les chapeaux</HairFiltersTip>
+  <HatHairFiltersTip>Ctrl+K sur un personnage sélectionné affiche ou masque cette combinaison de coiffure et de chapeau</HatHairFiltersTip>
+  <Apparel_equip_speed>Vitesse d'enfilage des vêtements</Apparel_equip_speed>
+  <Change_equip_speeds>Modifier les vitesses d'enfilage</Change_equip_speeds>
+  <Same_speed_for_all_apparel>Même vitesse pour tous les vêtements</Same_speed_for_all_apparel>
+  <Equip_speed_Ticks>Vitesse d'enfilage (ticks)</Equip_speed_Ticks>
+  <Equip_duration>Durée d'enfilage (%)</Equip_duration>
+  <Apparel_visibility>Visibilité des vêtements</Apparel_visibility>
+  <IndoorHidingMode>Masquer les vêtements seulement à l'intérieur</IndoorHidingMode>
+  <Hide_hats_when_indoors>Masquer les chapeaux</Hide_hats_when_indoors>
+  <Hide_jackets_when_indoors>Masquer les couches extérieures</Hide_jackets_when_indoors>
+  <Hats_only_while_drafted>Chapeaux seulement pendant la mobilisation</Hats_only_while_drafted>
+  <Show_hair_under_hats>Afficher les cheveux sous les chapeaux</Show_hair_under_hats>
+  <HatScaling>Taille des chapeaux</HatScaling>
+  <Normal__Narrow_Height>Normale + hauteur réduite</Normal__Narrow_Height>
+  <Narrow_Width>Largeur réduite</Narrow_Width>
+  <Hair_visibility>Visibilité des cheveux</Hair_visibility>
+  <HairScaleReset>Réinitialiser</HairScaleReset>
+  <Hair_Filter_Remove>{0} peut désormais être affiché sous les chapeaux</Hair_Filter_Remove>
+  <Hair_Filter_Add>{0} toujours masqué sous les chapeaux</Hair_Filter_Add>
+  <Hat_Filter_Remove>{0} peut désormais être masqué à l'intérieur ou hors mobilisation</Hat_Filter_Remove>
+  <Hat_Filter_Add>{0} toujours visible</Hat_Filter_Add>
+  <HairHat_Filter_Add>{0} toujours masqué sous {1}</HairHat_Filter_Add>
+  <HairHat_Filter_Remove>{0} désormais visible sous {1}</HairHat_Filter_Remove>
+</LanguageData>
